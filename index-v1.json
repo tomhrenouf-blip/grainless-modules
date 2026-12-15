@@ -1,0 +1,130 @@
+{
+  "modules": [
+    {
+      "description": "HEIC/HEIF decoding with libheif and libde265, and 8-bit HEIC encoding with kvazaar. For systems without a HEIC codec, or to choose it over the system codec.",
+      "files": [
+        {
+          "path": "grainless_heif.dylib",
+          "sha256": "194f7b8b0af9e287db44f9f308e80ef15405d728f5062aa832f5b629492b9367",
+          "size": 59352,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--grainless_heif.dylib"
+        },
+        {
+          "path": "libde265.0.2.3.dylib",
+          "sha256": "49e95f393d47ec7db5c366b854fa38a631e40a1801d49ffb4df7c677ca5ff3ff",
+          "size": 499960,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--libde265.0.2.3.dylib"
+        },
+        {
+          "path": "libheif.1.23.5.dylib",
+          "sha256": "1930dff922b4751a2c14274c533990ee6b582484486d1ec737ffb799c0f56aa5",
+          "size": 2400680,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--libheif.1.23.5.dylib"
+        },
+        {
+          "path": "licenses/kvazaar.txt",
+          "sha256": "f4909f37a19bce5cd75eb52543f017f1f20937cdb78a487cc9958b7cf73bef9a",
+          "size": 13107,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--licenses__kvazaar.txt"
+        },
+        {
+          "path": "licenses/libde265.txt",
+          "sha256": "e25949e1dc6e9c54be35904571ba75361d8432104ca8b57543fa4381c5bd084c",
+          "size": 49003,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--licenses__libde265.txt"
+        },
+        {
+          "path": "licenses/libheif.txt",
+          "sha256": "fa81ce652315b013359d6e8e4744335f31a50c7c192907176d3632f78a3b4596",
+          "size": 44366,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--licenses__libheif.txt"
+        },
+        {
+          "path": "module.json",
+          "sha256": "dad6a33adec452f1498848f8c5750b5fb6a44bba7683ccaf978ababb3abd3c6b",
+          "size": 754,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-macos-arm64--module.json"
+        }
+      ],
+      "id": "heif-codecs",
+      "kind": "native",
+      "licences": [
+        "LGPL-3.0-only",
+        "MIT",
+        "BSD-2-Clause",
+        "BSD-3-Clause",
+        "ISC",
+        "DOC",
+        "LicenseRef-Public-Domain"
+      ],
+      "name": "HEIF codecs (libheif, libde265, kvazaar)",
+      "notice": "Contains HEVC codecs: the libde265 decoder and the kvazaar encoder. HEVC is covered by patents licensed by Access Advance. This module is free of charge and not sold. libheif and libde265 are LGPL-3.0 libraries that you may replace.",
+      "platform": "macos-arm64",
+      "version": "1.0.0"
+    },
+    {
+      "description": "HEIC/HEIF decoding with libheif and libde265, and 8-bit HEIC encoding with kvazaar. For systems without a HEIC codec, or to choose it over the system codec.",
+      "files": [
+        {
+          "path": "grainless_heif.dll",
+          "sha256": "65a96de22f2fd115595b68a62c633e5c078afb23fb8bab1e62d1bcdb76e9d1c0",
+          "size": 34816,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--grainless_heif.dll"
+        },
+        {
+          "path": "heif.dll",
+          "sha256": "e593888e57c164d7d5a59e8603456a706b21a54a623e7b3afa87723f53276806",
+          "size": 1957376,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--heif.dll"
+        },
+        {
+          "path": "libde265.dll",
+          "sha256": "c0360866011d76367bdc7645f689b55d2be59af7d24bc33ce3c6f033883d220d",
+          "size": 376320,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--libde265.dll"
+        },
+        {
+          "path": "licenses/kvazaar.txt",
+          "sha256": "724768c04b891180dd1f958868008a4e71bcaff7161ea1587208dc0b666e2e73",
+          "size": 13478,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--licenses__kvazaar.txt"
+        },
+        {
+          "path": "licenses/libde265.txt",
+          "sha256": "ceb44cd6eb6320ea2ef3b99528d907ec923e288655f7444d13969f360a6b5ac4",
+          "size": 50018,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--licenses__libde265.txt"
+        },
+        {
+          "path": "licenses/libheif.txt",
+          "sha256": "fa81ce652315b013359d6e8e4744335f31a50c7c192907176d3632f78a3b4596",
+          "size": 44366,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--licenses__libheif.txt"
+        },
+        {
+          "path": "module.json",
+          "sha256": "340b7794dd5956286645d272d23baf76d703ccdfd0ad818871f6f25c9f203e28",
+          "size": 765,
+          "url": "https://github.com/tomhrenouf-blip/grainless-modules/releases/download/modules-2026-12-15/heif-codecs-1.0.0-windows-x64--module.json"
+        }
+      ],
+      "id": "heif-codecs",
+      "kind": "native",
+      "licences": [
+        "LGPL-3.0-only",
+        "MIT",
+        "BSD-2-Clause",
+        "BSD-3-Clause",
+        "ISC",
+        "DOC",
+        "LicenseRef-Public-Domain"
+      ],
+      "name": "HEIF codecs (libheif, libde265, kvazaar)",
+      "notice": "Contains HEVC codecs: the libde265 decoder and the kvazaar encoder. HEVC is covered by patents licensed by Access Advance. This module is free of charge and not sold. libheif and libde265 are LGPL-3.0 libraries that you may replace.",
+      "platform": "windows-x64",
+      "version": "1.0.0"
+    }
+  ],
+  "schema": 1,
+  "serial": 1
+}
